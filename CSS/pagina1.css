@@ -1,0 +1,29 @@
+.contenedor{
+    margin: auto;
+    /*tamanño maximo del contenedor*/
+    max-width: 90%;
+    display: grid;
+    grid-template-areas: 
+        "encabezado encabezado"
+        "menu contenido"
+        "pie pie";
+grid-template-columns: 1fr 3fr;
+/*vh=vertical height se utiliza en lugar de %*/
+grid-template-rows: 20vh 70vh 10vh;
+}
+header{
+    grid-area: encabezado;
+    background-color: antiquewhite;
+}
+nav{
+    grid-area: menu;
+    background-color: aqua;
+}
+main{
+    grid-area: contenido;
+    background-color: burlywood;
+}
+footer{
+    grid-area: pie;
+    background-color: aquamarine;
+}
